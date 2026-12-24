@@ -1,21 +1,21 @@
 # C++ Workspace
 
-Ejercicios en C++ de **Análisis y Diseño de Algoritmos**, asignatura de segundo curso del grado en Ingeniería del Software.
+Aquí guardo los ejercicios de C++ que hice en Análisis y Diseño de Algoritmos, en segundo de Ingeniería del Software.
 
 ## Contenido
 
-- **01–02 · Matrices y ordenación.** Clase matriz y algoritmos de burbuja, inserción y selección.
-- **03–05 · Diseño de algoritmos.** Recursividad, *merge sort*, resolución de laberintos con *backtracking* y cambio de monedas con un algoritmo voraz.
-- **06–08 · Estructuras de datos.** Listas contiguas y enlazadas, pilas y colas, y tablas hash aplicadas a una agenda.
+Hay ejercicios de matrices, ordenación y recursividad. También hay un laberinto resuelto con *backtracking*, un ejercicio de cambio de monedas y prácticas de listas, pilas, colas y tablas hash.
 
-Cada ejercicio ocupa una carpeta numerada. El código está en `app/` y los enunciados y materiales de apoyo están en `assets/`.
+Cada ejercicio tiene su propia carpeta. Dentro, `app/` contiene el código y `assets/` contiene el enunciado y el material de apoyo.
 
-## Compilación y ejecución
+## Cómo probar un ejercicio
 
-Con un compilador compatible con C++17 y `make`, puedes probar el ejercicio del palíndromo desde la raíz del repositorio.
+Para probar el palíndromo, abre una terminal en la carpeta del repositorio y ejecuta estos comandos con `g++` instalado.
 
 ```sh
-printf 'radar\n' | make -C 03a_recursividad_palindromo/app -f ../Makefile run
+cd 03a_recursividad_palindromo/app
+g++ -std=c++17 main.cpp -o main
+./main
 ```
 
-Para un ejercicio de un solo archivo sin `Makefile`, como burbuja, usa `c++ -std=c++17 02a_algo_orden_burbuja/app/burbuja.cpp -o burbuja` y ejecuta `./burbuja`.
+Cuando el programa esté en marcha, escribe `radar` y pulsa Enter. Deberías ver `1` en pantalla.

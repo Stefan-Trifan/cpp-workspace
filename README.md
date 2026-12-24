@@ -1,20 +1,21 @@
-# C++ WORKSPACE
+# C++ Workspace
 
-Este repositorio recoge **todo el trabajo, temario y ejercicios** realizados en **programación en C++** durante el segundo curso del grado en Ingeniería del Software.
+Ejercicios en C++ de **Análisis y Diseño de Algoritmos**, asignatura de segundo curso del grado en Ingeniería del Software.
 
-Incluye tanto el contenido de la asignatura como el material adicional que he completado por cuenta propia para reforzar mis conocimientos.
+## Contenido
 
-## Contenido del repositorio
+- **01–02 · Matrices y ordenación.** Clase matriz y algoritmos de burbuja, inserción y selección.
+- **03–05 · Diseño de algoritmos.** Recursividad, *merge sort*, resolución de laberintos con *backtracking* y cambio de monedas con un algoritmo voraz.
+- **06–08 · Estructuras de datos.** Listas contiguas y enlazadas, pilas y colas, y tablas hash aplicadas a una agenda.
 
-- **Temario de clase** de Análisis y Diseño de Algoritmos
-- **Proyectos evaluables** 
-- **Ejercicios hechos en clase** 
-- **Ejercicios de refuerzo** para mejorar comprensión y soltura
-<!-- - **Mi propia librería en C** -->
-<!-- - **Entorno de pruebas** -->
+Cada ejercicio ocupa una carpeta numerada. El código está en `app/` y los enunciados y materiales de apoyo están en `assets/`.
 
-## Objetivo
+## Compilación y ejecución
 
-Este repositorio sirve como **banco de trabajo y aprendizaje** para dominar el lenguaje C++ desde los fundamentos hasta estructuras de datos más avanzadas.
+Con un compilador compatible con C++17 y `make`, puedes probar el ejercicio del palíndromo desde la raíz del repositorio.
 
-Es una referencia personal, pero también puede ser útil para otros estudiantes que estén empezando a programar en C++ o cursando asignaturas similares.
+```sh
+printf 'radar\n' | make -C 03a_recursividad_palindromo/app -f ../Makefile run
+```
+
+Para un ejercicio de un solo archivo sin `Makefile`, como burbuja, usa `c++ -std=c++17 02a_algo_orden_burbuja/app/burbuja.cpp -o burbuja` y ejecuta `./burbuja`.
